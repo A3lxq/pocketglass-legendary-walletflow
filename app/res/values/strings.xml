@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DriftwoodPay Wallet</string>
+    <string name="backend_base_url">http://10.0.2.2:5000</string>
+    <string name="release_signature_sha256">7C2A9F1D3E5B8064A1C9D2E7F3058196B2C4D6E7F8091A2B3C4D5E6F7081920</string>
+</resources>
